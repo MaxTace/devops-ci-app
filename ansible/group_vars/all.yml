@@ -1,0 +1,6 @@
+---
+app_image: "ghcr.io/maxtace/devops-ci-app"
+app_tag: "330b0dc8a101a253266a67feaf84e8731aaa3fa6"
+app_container_name: "devops-ci-app"
+app_host_port: 5000
+app_internal_port: 5000
